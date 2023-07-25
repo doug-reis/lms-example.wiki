@@ -7,10 +7,10 @@
 # Utilizando o LMS
 ## Implementação em LWC
 
-`
+```
 import { LightningElement,track } from \'lwc\';
-import { publish,subscribe,unsubscribe,createMessageContext,releaseMessageContext } from 'lightning/messageService';
-import CANAL_EXEMPLO from "@salesforce/messageChannel/ApresentacaoMensal__c";
+import { publish,subscribe,unsubscribe,createMessageContext,releaseMessageContext } from \'lightning/messageService\';
+import CANAL_EXEMPLO from \"@salesforce\/messageChannel\/ApresentacaoMensal__c\";
 
 export default class ExemploMessageChannelLWC extends LightningElement {
     @track message = \'\';
@@ -59,5 +59,7 @@ export default class ExemploMessageChannelLWC extends LightningElement {
     }
 
 }
-`
+```
+
+
 ## Implementação em Visualforce
